@@ -26,6 +26,9 @@
 - [Bathroom Drainage Cleaning Service Lakeland](https://local-business-guides.github.io/insight-underground-solutions-sewer-cleaning-and-i/bathroom-drainage-cleaning-service-lakeland/): Bathroom Drainage Cleaning Service Lakeland helps clarify sewer concerns and next steps. Call InSight Underground Solutions in Lakeland to discuss your line.
 - [Drainage service Lakeland](https://local-business-guides.github.io/insight-underground-solutions-sewer-cleaning-and-i/drainage-service-lakeland/): Drainage service Lakeland helps you sort cleaning, inspection, or line-location needs. Call InSight Underground Solutions in Lakeland to talk it through.
 
+## Newsroom
+- [Lakeland Businesses Can Learn About Sewer Maintenance in New InSight Materials](https://local-business-guides.github.io/insight-underground-solutions-sewer-cleaning-and-i/news/2026-12-08-lakeland-businesses-can-learn-about-sewer/): InSight Underground Solutions has published a commercial sewer cleaning guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Commercial Sewer Cleaning in Lakeland, Florida](https://local-business-guides.github.io/insight-underground-solutions-sewer-cleaning-and-i/): Keep commercial sewer lines in view and ready for service with cleaning and inspection from a Lakeland team. Call +1863-864-5790.
 - [About InSight Underground Solutions](https://local-business-guides.github.io/insight-underground-solutions-sewer-cleaning-and-i/about/): About InSight Underground Solutions Sewer Cleaning & Inspection, Lakeland.
@@ -33,4 +36,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/insight-underground-solutions-sewer-cleaning-and-i/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/insight-underground-solutions-sewer-cleaning-and-i/news/rss.xml)
 - [Main resource site](https://insight-underground-lakeland.localwebsites.chatgpt.site)

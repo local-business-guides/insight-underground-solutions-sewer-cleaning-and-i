@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/insight-underground-solutions-sewer-cleaning-and-i/sitemap.xml
+Sitemap: https://local-business-guides.github.io/insight-underground-solutions-sewer-cleaning-and-i/news-sitemap.xml
